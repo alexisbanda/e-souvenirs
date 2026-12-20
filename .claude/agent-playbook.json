@@ -23,7 +23,8 @@
     "enabled": true
   },
   "second_reviewer": {
-    "enabled": true
+    "enabled": true,
+    "internal_review": false
   },
   "environment": {
     "dev_url": "",
